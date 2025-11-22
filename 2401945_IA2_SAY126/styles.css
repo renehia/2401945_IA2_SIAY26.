@@ -1,0 +1,466 @@
+:root {
+  --primary-color: #ffb6c1;       
+  --secondary-color: #ffffff;    
+  --accent-color: #444;           
+  --border-color: #c680aa;       
+
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Montserrat', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding:0;
+  font-family: var(--font-body);
+  background: url("../Assets/hair.jpg");
+  color: var(--accent-color);
+  line-height: 1.6;
+}
+
+.header {
+  width: 100%;
+  background: var(--secondary-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  border-bottom: 2px solid var(--primary-color);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  position: sticky; /* stays at top */
+  top: 0;
+}
+
+.header-title {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  letter-spacing: 1px; 
+}
+
+.section-title {
+ margin-top: 30px;
+ font-size: 1.3rem;
+ font-weight: 600;
+ font-family: var(--font-heading);
+ color: var(--primary-color);
+}
+
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-left img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid var(--primary-color);
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--accent-color);
+  letter-spacing: 1px;
+}
+
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;      
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  display: inline-block;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--accent-color);
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: 0.25s ease;
+}
+
+.nav-links a:hover {
+  background: var(--primary-color);
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(255,182,193,0.4);
+}
+
+
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 25px;
+  background: var(--secondary-color);
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+  border: 1px solid var(--border-color);
+}
+
+form label {
+    display: block;        /* ensure each label is on its own line */
+    text-align: center;    /* center the label text */
+    margin-bottom: 5px;    /* spacing between label and input */
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--accent-color);
+    font-family: var(--font-body);
+}
+
+
+
+input, select {
+  display: block;
+  width: 80%;
+  max-width: 300px;
+  padding: 10px;
+  margin: 0 auto 15px auto;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: #d9bdd0;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+button {
+  display: block;
+  margin: 0 auto 15px auto;
+  width: 80%;
+  max-width: 300px;
+  padding: 14px;
+  border: none;
+  background: var(--primary-color);
+  color: #472e21;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+button:hover {
+    background: #ff95a2;
+    transform: translateY(-2px);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table, th, td {
+  border: 1px solid #ddd;
+}
+
+th, td {
+  padding: 10px;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.footer a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+body.login-page {
+    background: url("../Assets/hair.jpg");
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.login-box {
+    background: rgba(255, 240, 245, 0.95);
+    padding: 30px;
+    width: 350px;
+    margin: 10% auto;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(255, 100, 150, 0.3);
+}
+
+.login-btn {
+    background-color: #ca3c75;
+}
+
+.login-btn:hover {
+    background-color: #e0558c;
+}
+/* --- Login logo section --- */
+.logo-area {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo-area img {
+    width: 120px;
+    height: auto;
+    border-radius: 15px;
+    border: 3px solid var(--primary-color);
+    box-shadow: 0 0 10px rgba(255, 150, 180, 0.4);
+}
+
+.brand-title {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    margin-top: 10px;
+    color: #d35489;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.home-products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 60px;
+    padding: 10px;
+   
+}
+
+.product-item {
+    width: 100%;
+    min-width: 200px;
+    text-align: center;
+}
+
+.about-img {
+    width: 100%;
+    border-radius: 15px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.option-label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: 8px;
+  display: block;
+  color: var(--accent-color);
+}
+
+.option-select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: #ffe6f2;
+  font-size: 0.9rem;
+}
+.product-card {
+  width: 280px;
+  background: #dba6b8;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  border: 1px solid var(--border-color);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-12px) scale(1.05); 
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  background: #ffe6f8;
+}
+
+.product-card img {
+  width: 80%;
+  height: auto;
+  border-radius: 15px;
+  margin: 0px;
+  transition: transform 0.35s ease;
+}
+
+.product-card .price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin: 10px 0;
+}
+.product-card::after {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  width: calc(100% + 20px);
+  height: calc(100% + 20px);
+  border-radius: 20px;
+  background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.product-card:hover::after {
+  opacity: 1;
+}
+
+/* --- Cart Page Styling --- */
+.cart-title {
+    font-family: var(--font-heading); 
+    font-weight: 700;
+    color: var(--primary-color);       
+    text-align: center;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;       
+    font-family: var(--font-body);
+    font-size: 1rem;
+}
+
+.cart-table th {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    font-weight: 600;
+}
+
+.cart-table td {
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    background: #ffe6f2;
+}
+
+.cart-table tr.total-row td {
+    font-weight: 700;
+    background-color: #dba6b8;
+    color: #472e21;
+}
+
+
+.cart-container button {
+    display: block;
+    margin: 20px auto 0 auto;
+    width: 200px;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #472e21;
+    background: var(--primary-color);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.cart-container button:hover {
+    background: #ff95a2;
+    transform: translateY(-2px);
+}
+
+.logo {
+    text-align: center;             
+    margin: 20px 0;               
+    padding: 10px;
+    background: #ffe6f2;            
+    border-radius: 15px;            
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+    display: inline-block;          
+}
+
+.logo img {
+    width: 180px;                   
+    height: auto;
+    border-radius: 12px;            
+    border: 2px solid var(--primary-color);
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05);         
+}
+
+/*--Storyboard--*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background: #f9f9f9;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.storyboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.frame {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(225, 77, 183, 0.2);
+    text-align: center;
+}
+
+.frame img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.frame p {
+    margin-top: 14px;
+    font-size: 14px;
+}
+
+.references {
+    margin: 40px auto;
+    width: 80%;
+    font-family: "Times New Roman", serif;
+    line-height: 1.6;
+}
+
+.references h2 {
+    text-align: left;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.references p {
+    margin: 8px 0;
+    text-indent: -20px;   
+    margin-left: 20px;    
+}
+
+.references a {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
